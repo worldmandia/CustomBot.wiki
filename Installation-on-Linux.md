@@ -2,6 +2,6 @@
 
 2. Put the jar file in a separate folder and create start.sh
 
-3. In the start.sh file, enter this: ```java -jar <name of jar file>.jar```
+3. In the start.sh file, enter this: ```java -Dfile.encoding=UTF-8 -jar <name of jar file>.jar```
 
 4. Run the command: ```sh start.sh```
