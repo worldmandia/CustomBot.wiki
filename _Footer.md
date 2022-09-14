@@ -1,0 +1,1 @@
+I recommend to use Linux or on Windows run via Git
