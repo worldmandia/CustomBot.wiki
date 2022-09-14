@@ -1,4 +1,4 @@
-**Wiki**
+### Wiki
 
 * [Home](https://github.com/mani1232/CustomBot/wiki)
 
