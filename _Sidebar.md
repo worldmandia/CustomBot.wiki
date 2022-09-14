@@ -5,3 +5,6 @@
 **Installation & launch**
 
 * [Installation on Linux](https://github.com/mani1232/CustomBot/wiki/Installation-on-Linux)
+* [Installation on Windows](https://github.com/mani1232/CustomBot/wiki/Installation-on-Linux)
+
+**Settings & Features**
