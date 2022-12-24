@@ -41,3 +41,5 @@ choiceData = ["name::value"] # Options choices. Use in format name::value. (type
 * **ATTACHMENT** - Options which accept a file attachment
 
 ## Filters feature
+
+[Explained here](https://github.com/mani1232/CustomBot/wiki/Filters-feature)
