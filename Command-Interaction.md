@@ -27,17 +27,17 @@ choiceData = ["name::value"] # Options choices. Use in format name::value. (type
 
 ### Types
 
-UNKNOWN - Placeholder for future option types
-SUB_COMMAND - Option which is serialized as subcommand, this is only used for internals and should be ignored by users.
-SUB_COMMAND_GROUP - Option which is serialized as subcommand groups, this is only used for internals and should be ignored by users.
-STRING - Options which accept text inputs. This also supports role/channel/user mentions.
-INTEGER - Options which accept Long integer inputs
-BOOLEAN - Options which accept boolean true or false inputs
-USER - Options which accept a single Member or User
-CHANNEL - Options which accept a single GuildChannel
-ROLE - Options which accept a single Role
-MENTIONABLE - Options which accept a single Role, User, or Member.
-NUMBER - Options which accept a Double value (also includes Long)
-ATTACHMENT - Options which accept a file attachment
+* UNKNOWN - Placeholder for future option types
+* SUB_COMMAND - Option which is serialized as subcommand, this is only used for internals and should be ignored by users.
+* SUB_COMMAND_GROUP - Option which is serialized as subcommand groups, this is only used for internals and should be ignored by users.
+* STRING - Options which accept text inputs. This also supports role/channel/user mentions.
+* INTEGER - Options which accept Long integer inputs
+* BOOLEAN - Options which accept boolean true or false inputs
+* USER - Options which accept a single Member or User
+* CHANNEL - Options which accept a single GuildChannel
+* ROLE - Options which accept a single Role
+* MENTIONABLE - Options which accept a single Role, User, or Member.
+* NUMBER - Options which accept a Double value (also includes Long)
+* ATTACHMENT - Options which accept a file attachment
 
 ## Filters feature
