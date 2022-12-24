@@ -10,3 +10,4 @@
 **Settings & Features**
 
 * [Command Interaction](https://github.com/mani1232/CustomBot/wiki/Command-Interaction)
+* [Filters feature](https://github.com/mani1232/CustomBot/wiki/Filters-feature)
