@@ -8,3 +8,5 @@
 * [Installation on Windows](https://github.com/mani1232/CustomBot/wiki/Installation-on-Windows)
 
 **Settings & Features**
+
+* [Command Interaction](https://github.com/mani1232/CustomBot/wiki/Command-Interaction)
