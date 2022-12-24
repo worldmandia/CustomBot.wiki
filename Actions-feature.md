@@ -10,6 +10,8 @@ The first thing you need to select is the type, then you need to add the desired
 
 You can see all available types below.
 
+Note: If the Action interacts with something, then you need to add it to TempData
+
 ### SEND_EMBED
 Sends Embed to where the interaction was
 
