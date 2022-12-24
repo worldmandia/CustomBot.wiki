@@ -6,4 +6,18 @@ Note: Filters in interactions and in actions are different
 
 ## Creating an Action
 
-The first thing you need to select is the type, then you need to add the desired parameters of this type
+The first thing you need to select is the type, then you need to add the desired parameters of this type.
+
+You can see all available types below.
+
+### SEND_EMBED
+Sends Embed to where the interaction was
+
+Parameters 
+```toml
+type = "SEND_EMBED" # (Type: String)
+title = "title" # (Type: String)
+description = "description" # (Type: String)
+ephemeral = false # Works only where possible (Type: true or false)
+color = "ffffff" # The # sign is optional (Type: String.ColorInHex)
+```
