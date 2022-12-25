@@ -1,6 +1,8 @@
 ## Basic in commands
 Here is an example of creating a command
 
+Note: Filters in interactions and in actions are different
+
 ```toml
 [[command]]
 	actionsIds = ["muteAction", "defaineAction", "sendSuccessMuteEmbed"] # Actions ids  (type: List.String)
