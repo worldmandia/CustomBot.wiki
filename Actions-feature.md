@@ -1,6 +1,6 @@
 ## Introduction to Actions
 
-To add a new action you need to create it in the folder actions/id.toml, where 'id' is both the name of the file and the name of the action
+To add a new list of actions you need to create it in the folder actions/id.toml, where 'id' is both the name of the file and the name of the actions
 
 Note: Filters in interactions and in actions are different
 
@@ -17,6 +17,7 @@ Sends Embed to where the interaction was
 
 Parameters 
 ```toml
+[[action]]
 type = "SEND_EMBED" # (Type: String)
 title = "title" # (Type: String)
 description = "description" # (Type: String)
