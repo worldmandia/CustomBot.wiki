@@ -11,4 +11,5 @@
 
 * [Command Interaction](https://github.com/mani1232/CustomBot/wiki/Command-Interaction)
 * [Actions feature](https://github.com/mani1232/CustomBot/wiki/Actions-feature)
+* [Sub-action feature](https://github.com/mani1232/CustomBot/wiki/Sub-action-feature)
 * [Filters feature](https://github.com/mani1232/CustomBot/wiki/Filters-feature)
