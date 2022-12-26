@@ -1,4 +1,4 @@
-## Interactions feature
+# Interactions feature
 
 Here is an explanation about all the interactions that are available for customization.
 
