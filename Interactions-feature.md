@@ -49,6 +49,12 @@ choiceData = ["name::value"] # Options choices. Use in format name::value. (type
 
 ## Buttons feature
 
+```toml
+[[button]]
+	actionsIds = ["muteAction", "defaineAction", "sendSuccessMuteEmbed"] # Actions ids  (type: List.String)
+	filtersIds = ["myfilter"] # Filters ids (type: List.String)
+	id = "giverandomrolebutton" # Button id (type: String)
+```
 
 
 ## Filters feature
