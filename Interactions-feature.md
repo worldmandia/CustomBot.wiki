@@ -1,7 +1,7 @@
 ## 
 
+## Commands feature
 
-## Basic in commands
 Here is an example of creating a command
 
 Note: Filters in interactions and in actions are different
@@ -17,7 +17,7 @@ Note: Filters in interactions and in actions are different
         isNSFW = true # Will this command only be in NSFW channels? (type: true or false)
 ```
 
-## Options feature
+### Options feature
 Note: in [command.option.id] you must replace 'id' with the id you use in the 'optionIds' list
 
 ```toml
@@ -44,6 +44,10 @@ choiceData = ["name::value"] # Options choices. Use in format name::value. (type
 * **MENTIONABLE** - Options which accept a single Role, User, or Member.
 * **NUMBER** - Options which accept a Double value (also includes Long)
 * **ATTACHMENT** - Options which accept a file attachment
+
+## Buttons feature
+
+
 
 ## Filters feature
 
