@@ -1,4 +1,4 @@
-## Introduction to Actions
+# Introduction to Actions (Old info, soon update)
 
 To add a new list of actions you need to create it in the folder actions/id.toml, where 'id' is both the name of the file and the name of the actions
 
