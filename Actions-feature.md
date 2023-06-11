@@ -14,6 +14,7 @@ Sends Embed to where the interaction was
 ### Parameters 
 ```toml
 [[Action]]
+	id = "unique_id" # Action id \n (Type: String)
 	type = "SEND_EMBED" # (Type: String)
 	title = "title" # Supports new lines by \n (Type: String)
 	url = "url" # Link in title (Type: String.url)
