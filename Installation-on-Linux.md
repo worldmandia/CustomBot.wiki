@@ -4,4 +4,4 @@
 
 3. In the start.sh file, enter this: ```java -Dfile.encoding=UTF-8 -jar <name of jar file>.jar```
 
-4. Run the command: ```sh start.sh```
+4. Run the command: ```cd /path/to/bot``` and ```sh start.sh```
