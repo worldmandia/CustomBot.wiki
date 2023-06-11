@@ -36,6 +36,7 @@ Sends message to where the interaction was
 ### Parameters 
 ```toml
 [[Action]]
+	id = "unique_id" # Action id \n (Type: String)
 	type = "SEND_MESSAGE" # (Type: String)
 	message = "message " # Supports new lines by \n (Type: String)
 	reply = true # Works only where possible and need for answer any interaction (Type: true or false)
