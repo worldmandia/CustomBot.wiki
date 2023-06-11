@@ -1,8 +1,4 @@
-# Introduction to Actions (Old info, soon update)
-
-To add a new list of actions you need to create it in the folder actions/id.toml, where 'id' is both the name of the file and the name of the actions
-
-Note: Filters in interactions and in actions are different
+# Introduction to Actions
 
 ## Creating an Action
 
@@ -12,15 +8,23 @@ You can see all available types below.
 
 Note: If the Action interacts with something, then you need to add it to TempData
 
-### SEND_EMBED
+## SEND_EMBED
 Sends Embed to where the interaction was
 
-Parameters 
+### Parameters 
 ```toml
-[[action]]
+[[Action]]
 type = "SEND_EMBED" # (Type: String)
-title = "title" # (Type: String)
-description = "description" # (Type: String)
+title = "title" # Supports new lines by \n (Type: String)
+title = "url" # Link in title (Type: String.url)
+timestamp = "NOW" # NOW for time when it run or empty for disable (Type: String.time)
+description = "description" # Supports new lines by \n (Type: String)
+thumbnail = "link" # Url to image (Type: String.url)
+author = "author " # Supports new lines by \n (Type: String)
+footer = "footer " # Supports new lines by \n (Type: String)
+image = "link" # Url to image (Type: String.url)
 ephemeral = false # Works only where possible (Type: true or false)
 color = "ffffff" # The # sign is optional (Type: String.ColorInHex)
+reply = true # Works only where possible and need for answer any interaction (Type: true or false)
 ```
+[Example](https://raw.githubusercontent.com/DV8FromTheWorld/JDA/assets/assets/docs/embeds/01-Overview.png)
