@@ -11,3 +11,7 @@ Enable_Discord_Bot_Module = true # Enable Discord Module
 Configs_Folder = "test" # Folder with all others configs
 Discord_Configs = "discordConfigs" # Folder with discord configs
 ```
+
+# global_lang.toml
+
+File with the text that is used by the bot, it adds what it is missing
