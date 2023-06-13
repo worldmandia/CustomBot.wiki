@@ -9,6 +9,7 @@
 
 **Settings & Features**
 
+* [Settings](https://github.com/mani1232/CustomBot/wiki/Settings)
 * [Interactions feature](https://github.com/mani1232/CustomBot/wiki/Interactions-feature)
 * [Actions feature](https://github.com/mani1232/CustomBot/wiki/Actions-feature)
 * [Filters feature](https://github.com/mani1232/CustomBot/wiki/Filters-feature)
